@@ -10,3 +10,5 @@
 
 [06_Barra_desplazamiento](https://user-images.githubusercontent.com/102904674/161447176-c85c399b-5f53-4f86-aac3-a4f97e11e575.png)
 
+[07_Responsive](https://user-images.githubusercontent.com/102904674/161447377-dfbe66c4-daaf-4c31-9108-bd60e6e3dc35.png)
+
