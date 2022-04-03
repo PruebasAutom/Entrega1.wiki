@@ -16,3 +16,5 @@
 
 [09_Texto_bio_largo](https://user-images.githubusercontent.com/102904674/161449696-b6a590b3-2c6a-4b31-8b5a-c4ecee5f163e.png)
 
+[10_Email_invalido](https://user-images.githubusercontent.com/102904674/161450171-c873c63d-4cc5-4d9a-894e-7d58a60278aa.png)
+
