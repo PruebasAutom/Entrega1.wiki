@@ -8,3 +8,5 @@
 
 [05_Help](https://user-images.githubusercontent.com/102904674/161445601-c881d3ef-ebc7-4657-a508-6a706f728c35.png)
 
+[06_Barra_desplazamiento](https://user-images.githubusercontent.com/102904674/161447176-c85c399b-5f53-4f86-aac3-a4f97e11e575.png)
+
