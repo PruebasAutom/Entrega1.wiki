@@ -14,3 +14,5 @@
 
 [08_Mensaje_correo_invalido](https://user-images.githubusercontent.com/102904674/161447728-125e1853-2511-4495-bcd1-b637b81452f7.png)
 
+[09_Texto_bio_largo](https://user-images.githubusercontent.com/102904674/161449696-b6a590b3-2c6a-4b31-8b5a-c4ecee5f163e.png)
+
