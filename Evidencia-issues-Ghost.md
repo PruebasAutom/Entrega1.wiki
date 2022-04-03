@@ -18,3 +18,5 @@
 
 [10_Email_invalido](https://user-images.githubusercontent.com/102904674/161450171-c873c63d-4cc5-4d9a-894e-7d58a60278aa.png)
 
+[11_Limite_caracteres](https://user-images.githubusercontent.com/102904674/161450621-4dd62568-7bcf-43cb-8151-a92b06387c44.png)
+
